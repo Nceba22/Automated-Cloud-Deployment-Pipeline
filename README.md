@@ -10,6 +10,8 @@ GitHub Actions (CI/CD Pipeline)
    │        ├── Push Image to Container Registry
    │        └── Deploy Infrastructure with Terraform
    │
+
+   
    ▼
 Cloud Infrastructure
    │
@@ -28,22 +30,32 @@ Cloud Infrastructure
 | Prometheus / CloudWatch / Grafana | Monitoring                  |
 
 **Project Folder StructureProject Folder Structure**
+
+
+
 Automated-Cloud-Deployment-Pipeline
+
 │
 ├── app
 │   ├── app.py
 │   ├── requirements.txt
 │   └── Dockerfile
 │
+
+
 ├── terraform
 │   ├── main.tf
 │   ├── variables.tf
 │   └── outputs.tf
 │
+
+
 ├── .github
 │   └── workflows
 │       └── deploy.yml
 │
+
+
 ├── monitoring
 │   └── prometheus.yml
 │
